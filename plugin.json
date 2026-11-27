@@ -87,9 +87,257 @@
       "publication": {
         "release_notes": "Improved Spanish and English discovery, first-use prompts and sourced result guidance across Spain utilities. No new data access, payment features or background monitoring.",
         "translations": {
+          "am": {
+            "subtitle": "የስፔን ክፍት የመረጃ ስብስቦች",
+            "description": "በስፔን ውስጥ ለምርምር እና ለመረጃ ፕሮጀክቶች የውሂብ ስብስቦችን ያግኙ። ኦፊሴላዊውን የdatos.gob.es ካታሎግ በርዕስ ይፈልጉ፣ መኖሪያ ቤት፣ ትራንስፖርት፣ ሥራ እና ሌሎች የሕዝብ መረጃ ፍላጎቶችን ጨምሮ። አሳታሚዎችን፣ የፋይል ቅርጸቶችን፣ የስርጭት አገናኞችን እና የተገለጹ ፈቃዶችን ያወዳድሩ፣ የካታሎግ አገናኞችን እና የጎደለ መረጃን ግልጽ አድርገው ያሳዩ። አስፈላጊ ሲሆን ተጨማሪ ገጾችን ይቀጥሉ። ይህ ማገናኛ የካታሎግ ሜታዳታ ብቻ ይመልሳል፤ የውሂብ ፋይሎችን አያወርድም ወይም አይፈትሽም፣ እና ዝርዝር መኖሩ ብቻ ወቅታዊነትን፣ መዳረሻን ወይም የዳግም አጠቃቀም መብትን አያረጋግጥም።"
+          },
+          "ar": {
+            "subtitle": "بيانات إسبانيا المفتوحة",
+            "description": "ابحث عن مجموعات البيانات للأبحاث ومشاريع البيانات في إسبانيا (España). ابحث في الفهرس الرسمي datos.gob.es حسب الموضوع، بما في ذلك الإسكان والنقل والتوظيف وغيرها من احتياجات البيانات العامة. قارن بين الناشرين وصيغ الملفات وروابط التوزيع والتراخيص المعلنة مع إبقاء روابط الفهرس والبيانات الوصفية الناقصة واضحة. انتقل إلى صفحات إضافية عند الحاجة. يعيد الموصل البيانات الوصفية للفهرس فقط؛ ولا يقوم بتنزيل ملفات البيانات أو فحصها، كما أن الإدراج وحده لا يثبت الحداثة أو إمكانية الوصول أو حقوق إعادة الاستخدام."
+          },
+          "bg-BG": {
+            "subtitle": "Отворени данни за Испания",
+            "description": "Намерете набори от данни за изследвания и проекти в Испания. Търсете в официалния каталог datos.gob.es по тема, включително жилища, транспорт, заетост и други публични данни. Сравнявайте издатели, файлови формати, връзки за разпространение и декларирани лицензи, като връзките към каталога и липсващите метаданни остават видими. Продължавайте към следващи страници при нужда. Конекторът връща метаданни от каталога; не изтегля и не проверява файлове, а самото вписване не доказва актуалност, достъп или права за повторна употреба."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের উন্মুক্ত ডেটা",
+            "description": "স্পেনে গবেষণা ও ডেটা প্রকল্পের জন্য ডেটাসেট খুঁজুন। আবাসন, পরিবহন, কর্মসংস্থানসহ অন্যান্য সরকারি ডেটার প্রয়োজনে বিষয় অনুযায়ী অফিসিয়াল datos.gob.es ক্যাটালগে অনুসন্ধান করুন। ক্যাটালগ লিংক এবং অনুপস্থিত মেটাডেটা দৃশ্যমান রেখে প্রকাশক, ফাইল ফরম্যাট, ডিস্ট্রিবিউশন লিংক ও ঘোষিত লাইসেন্স তুলনা করুন। প্রয়োজনে পরবর্তী পৃষ্ঠাগুলো দেখুন। কানেক্টরটি ক্যাটালগ মেটাডেটা প্রদান করে; এটি ডেটা ফাইল ডাউনলোড বা পরীক্ষা করে না, এবং কেবল তালিকাভুক্তি থাকলেই হালনাগাদ তথ্য, অ্যাক্সেস বা পুনর্ব্যবহারের অধিকার নিশ্চিত হয় না।"
+          },
+          "bs-BA": {
+            "subtitle": "Otvoreni podaci za Španiju",
+            "description": "Pronađite skupove podataka za istraživanja i podatkovne projekte u Španiji. Pretražujte službeni katalog datos.gob.es po temi, uključujući stanovanje, prevoz, zapošljavanje i druge javne podatke. Uporedite izdavače, formate datoteka, linkove za distribuciju i navedene licence, uz vidljive linkove kataloga i nedostajuće metapodatke. Nastavite na sljedeće stranice kada je korisno. Konektor vraća metapodatke kataloga; ne preuzima niti pregleda datoteke podataka, a samo navođenje ne potvrđuje ažurnost, pristup niti prava ponovne upotrebe."
+          },
+          "ca-ES": {
+            "subtitle": "Dades obertes d'Espanya",
+            "description": "Troba conjunts de dades per a recerca i projectes de dades a Espanya. Cerca al catàleg oficial datos.gob.es per tema, incloent-hi habitatge, transport, ocupació i altres necessitats de dades públiques. Compara editors, formats de fitxer, enllaços de distribució i llicències declarades, mantenint visibles els enllaços al catàleg i les metadades que falten. Continua per les pàgines següents quan calgui. El connector retorna metadades del catàleg; no descarrega ni inspecciona fitxers, i una fitxa per si sola no acredita actualitat, accés ni drets de reutilització."
+          },
+          "cs-CZ": {
+            "subtitle": "Otevřená data Španělska",
+            "description": "Najděte datové sady pro výzkum a datové projekty ve Španělsku. Hledejte v oficiálním katalogu datos.gob.es podle tématu, včetně bydlení, dopravy, zaměstnanosti a dalších veřejných dat. Porovnávejte vydavatele, formáty souborů, distribuční odkazy a deklarované licence se zobrazením odkazů na katalog i chybějících metadat. Podle potřeby přejděte na další stránky. Konektor vrací pouze metadata katalogu; soubory nestahuje ani nekontroluje a samotný záznam nepotvrzuje aktuálnost, přístup ani práva k opětovnému použití."
+          },
+          "da-DK": {
+            "subtitle": "Åbne data fra Spanien",
+            "description": "Find datasæt til forskning og dataprojekter i Spanien. Søg i det officielle datos.gob.es-katalog efter emne, herunder bolig, transport, beskæftigelse og andre offentlige databehov. Sammenlign udgivere, filformater, distributionslinks og angivne licenser med kataloglinks og manglende metadata synlige. Fortsæt til næste sider efter behov. Konnektoren returnerer katalogmetadata; den henter eller inspicerer ikke datafiler, og en registrering dokumenterer ikke i sig selv aktualitet, adgang eller genbrugsrettigheder."
+          },
+          "de-DE": {
+            "subtitle": "Offene Daten für Spanien",
+            "description": "Finden Sie Datensätze für Forschung und Datenprojekte in Spanien. Durchsuchen Sie den offiziellen Katalog datos.gob.es nach Themen wie Wohnen, Verkehr, Beschäftigung und weiteren öffentlichen Daten. Vergleichen Sie Herausgeber, Dateiformate, Distributionslinks und angegebene Lizenzen bei sichtbaren Kataloglinks und fehlenden Metadaten. Blättern Sie bei Bedarf weiter. Der Konnektor liefert nur Katalog-Metadaten; er lädt oder prüft keine Dateien, und ein Eintrag belegt allein weder Aktualität noch Zugriff oder Nachnutzungsrechte."
+          },
+          "el-GR": {
+            "subtitle": "Ανοικτά δεδομένα Ισπανίας",
+            "description": "Βρείτε σύνολα δεδομένων για έρευνα και έργα δεδομένων στην Ισπανία. Αναζητήστε στον επίσημο κατάλογο datos.gob.es ανά θέμα, όπως στέγαση, μεταφορές, απασχόληση και άλλες δημόσιες ανάγκες. Συγκρίνετε εκδότες, μορφές αρχείων, συνδέσμους διανομής και δηλωμένες άδειες, διατηρώντας ορατούς τους συνδέσμους και τα ελλείποντα μεταδεδομένα. Συνεχίστε σε επόμενες σελίδες όταν χρειάζεται. Ο συνδετήρας επιστρέφει μόνο μεταδεδομένα καταλόγου· δεν κατεβάζει ούτε ελέγχει αρχεία, και μια καταχώριση δεν αποδεικνύει επικαιρότητα, πρόσβαση ή δικαιώματα επαναχρησιμοποίησης."
+          },
+          "es-419": {
+            "subtitle": "Datos abiertos de España",
+            "description": "Encuentra conjuntos de datos para investigación y proyectos de datos en España. Busca en el catálogo oficial datos.gob.es por tema, incluyendo vivienda, transporte, empleo y otras necesidades de datos públicos. Compara publicadores, formatos de archivo, enlaces de distribución y licencias declaradas, manteniendo visibles los enlaces del catálogo y los metadatos faltantes. Avanza por más páginas cuando resulte útil. El conector devuelve metadatos del catálogo; no descarga ni inspecciona archivos, y un registro por sí solo no garantiza vigencia, acceso ni derechos de reutilización."
+          },
           "es-ES": {
             "subtitle": "Datos abiertos de España",
             "description": "Encuentra datasets públicos de España en el catálogo oficial datos.gob.es. Busca por tema y compara publicador, formatos, enlaces de distribución y licencia declarada. Continúa por páginas para revisar más resultados y consulta los enlaces oficiales cuando falten metadatos. Útil para investigación y proyectos de datos sobre vivienda, transporte, empleo y otros temas. El conector compara metadatos del catálogo: no descarga ni inspecciona archivos, y una ficha no confirma por sí sola actualidad, acceso o permiso de reutilización."
+          },
+          "et-EE": {
+            "subtitle": "Hispaania avaandmed",
+            "description": "Leidke Hispaania andmestikke teadustööks ja andmeprojektideks. Otsige ametlikust kataloogist datos.gob.es teemade kaupa, sealhulgas elamumajandus, transport, tööhõive ja muud avalikud andmed. Võrrelge avaldajaid, failivorminguid, levitamislinke ja märgitud litsentse, hoides kataloogilingid ja puuduvad metaandmed nähtaval. Vajadusel sirvige järgmisi lehti. Liides tagastab kataloogi metaandmeid; see ei laadi alla ega kontrolli faile ning kirje üksi ei kinnita ajakohasust, ligipääsu ega taaskasutusõigust."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan avoin data",
+            "description": "Löydä aineistoja tutkimukseen ja dataprojekteihin Espanjassa. Hae virallisesta datos.gob.es-luettelosta aiheittain, kuten asuminen, liikenne, työllisyys ja muut julkiset tiedot. Vertaile julkaisijoita, tiedostomuotoja, jakelulinkkejä ja ilmoitettuja lisenssejä pitäen luettelolinkit ja puuttuvat metatiedot näkyvissä. Jatka tarvittaessa seuraaville sivuille. Liitin palauttaa luettelon metatiedot; se ei lataa tai tutki tiedostoja, eikä pelkkä listaus vahvista ajantasaisuutta, pääsyä tai uudelleenkäyttöoikeuksia."
+          },
+          "fr-CA": {
+            "subtitle": "Données ouvertes d'Espagne",
+            "description": "Trouvez des jeux de données pour vos recherches et projets de données en Espagne. Interrogez le catalogue officiel datos.gob.es par thème, notamment le logement, le transport, l'emploi et d'autres données publiques. Comparez les éditeurs, les formats de fichiers, les liens de distribution et les licences déclarées, tout en gardant visibles les liens du catalogue et les métadonnées manquantes. Parcourez les pages suivantes au besoin. Le connecteur renvoie uniquement les métadonnées du catalogue; il ne télécharge ni n'inspecte les fichiers, et une fiche seule ne garantit ni actualité, ni accès, ni droits de réutilisation."
+          },
+          "fr-FR": {
+            "subtitle": "Données ouvertes d'Espagne",
+            "description": "Trouvez des jeux de données pour la recherche et vos projets en Espagne. Recherchez dans le catalogue officiel datos.gob.es par thème, dont le logement, les transports, l'emploi et d'autres données publiques. Comparez éditeurs, formats de fichiers, liens de distribution et licences déclarées, en conservant les liens du catalogue et les métadonnées manquantes visibles. Parcourez les pages suivantes si utile. Le connecteur renvoie les métadonnées du catalogue ; il ne télécharge ni n'inspecte les fichiers, et une fiche seule n'établit ni fraîcheur, ni accès, ni droits de réutilisation."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેનનો ઓપન ડેટા",
+            "description": "સ્પેનમાં સંશોધન અને ડેટા પ્રોજેક્ટ્સ માટે ડેટાસેટ્સ શોધો. આવાસ, પરિવહન, રોજગાર અને અન્ય જાહેર ડેટાની જરૂરિયાતો માટે વિષય મુજબ સત્તાવાર datos.gob.es કેટલોગમાં શોધો. કેટલોગ લિંક્સ અને ખૂટતો મેટાડેટા દૃશ્યમાન રાખીને પ્રકાશકો, ફાઇલ ફોર્મેટ્સ, વિતરણ લિંક્સ અને જાહેર કરેલા લાઇસન્સની તુલના કરો. જરૂર પડે ત્યારે આગળના પૃષ્ઠો જુઓ. કનેક્ટર માત્ર કેટલોગ મેટાડેટા આપે છે; તે ડેટા ફાઇલો ડાઉનલોડ કે તપાસતું નથી, અને માત્ર સૂચિ તાજેતરપણું, ઍક્સેસ કે પુનઃઉપયોગના અધિકારો સાબિત કરતી નથી."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन का ओपन डेटा",
+            "description": "स्पेन में शोध और डेटा परियोजनाओं के लिए डेटासेट खोजें। आवास, परिवहन, रोज़गार और अन्य सार्वजनिक डेटा ज़रूरतों के लिए विषय के अनुसार आधिकारिक datos.gob.es कैटलॉग खोजें। कैटलॉग लिंक और अनुपलब्ध मेटाडेटा को स्पष्ट रखते हुए प्रकाशकों, फ़ाइल फ़ॉर्मेट, वितरण लिंक और घोषित लाइसेंस की तुलना करें। आवश्यकतानुसार अगले पृष्ठ भी देखें। यह कनेक्टर केवल कैटलॉग मेटाडेटा लौटाता है; यह डेटा फ़ाइलें डाउनलोड या जाँचता नहीं है, और केवल सूचीबद्ध होना नवीनता, पहुँच या पुन: उपयोग अधिकार सिद्ध नहीं करता।"
+          },
+          "hr-HR": {
+            "subtitle": "Otvoreni podaci Španjolske",
+            "description": "Pronađite skupove podataka za istraživanja i podatkovne projekte u Španjolskoj. Pretražujte službeni katalog datos.gob.es po temi, uključujući stanovanje, promet, zapošljavanje i druge javne podatke. Usporedite izdavače, formate datoteka, poveznice za distribuciju i navedene licence, uz vidljive poveznice kataloga i nedostajuće metapodatke. Prijeđite na sljedeće stranice po potrebi. Poveznik vraća samo metapodatke kataloga; ne preuzima niti pregledava datoteke, a sam unos ne potvrđuje ažurnost, pristup ni prava ponovne uporabe."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyol nyílt adatok",
+            "description": "Találjon adatkészleteket kutatásokhoz és adatprojektekhez Spanyolországban. Keressen a hivatalos datos.gob.es katalógusban témák szerint, beleértve a lakhatást, közlekedést, foglalkoztatást és egyéb közadatokat. Hasonlítsa össze a kiadókat, fájlformátumokat, terjesztési linkeket és megadott licenceket úgy, hogy a katalóguslinkek és a hiányzó metaadatok láthatók maradnak. Szükség esetén lapozzon tovább. A csatlakozó csak katalógus-metaadatokat ad vissza; nem tölt le és nem vizsgál adatfájlokat, és önmagában a listázás nem igazol frissességet, hozzáférést vagy újrafelhasználási jogot."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի բաց տվյալներ",
+            "description": "Գտեք տվյալների հավաքածուներ Իսպանիայում հետազոտությունների և տվյալների նախագծերի համար։ Որոնեք պաշտոնական datos.gob.es կատալոգում ըստ թեմաների՝ բնակարանային, տրանսպորտի, զբաղվածության և այլ հանրային տվյալների։ Համեմատեք հրատարակիչներին, ֆայլերի ձևաչափերը, բաշխման հղումներն ու հայտարարագրված լիցենզիաները՝ տեսանելի պահելով կատալոգի հղումներն ու պակասող մետատվյալները։ Անհրաժեշտության դեպքում անցեք հաջորդ էջերին։ Միակցիչը վերադարձնում է միայն կատալոգի մետատվյալներ․ այն չի ներբեռնում կամ ստուգում ֆայլեր, և գրանցումն ինքնին չի հաստատում արդիականություն, հասանելիություն կամ վերաօգտագործման իրավունքներ։"
+          },
+          "id-ID": {
+            "subtitle": "Data terbuka Spanyol",
+            "description": "Temukan dataset untuk riset dan proyek data di Spanyol. Cari katalog resmi datos.gob.es berdasarkan topik, termasuk perumahan, transportasi, ketenagakerjaan, dan data publik lainnya. Bandingkan penerbit, format file, tautan distribusi, dan lisensi yang dinyatakan dengan tautan katalog serta metadata yang belum lengkap tetap terlihat. Lanjutkan ke halaman berikutnya bila perlu. Konektor ini hanya mengembalikan metadata katalog; tidak mengunduh atau memeriksa file data, dan pencantuman saja tidak memastikan keterbaruan, akses, atau hak penggunaan ulang."
+          },
+          "is-IS": {
+            "subtitle": "Opin gögn frá Spáni",
+            "description": "Finndu gagnasett fyrir rannsóknir og gagnaverkefni á Spáni. Leitaðu í opinbera datos.gob.es vörulistanum eftir efni, þar á meðal húsnæði, samgöngum, atvinnu og öðrum opinberum gögnum. Berðu saman útgefendur, skráarsnið, dreifingartengla og uppgefin leyfi með sýnilegum tenglum og vöntuðum lýsigögnum. Flettu yfir á næstu síður þegar við á. Tengið skilar eingöngu lýsigögnum úr skránni; það sækir hvorki né skoðar gagnaskrár og skráning ein og sér staðfestir ekki nýjustu stöðu, aðgang eða endurnýtingarrétt."
+          },
+          "it-IT": {
+            "subtitle": "Dati aperti della Spagna",
+            "description": "Trova dataset per ricerca e progetti di dati in Spagna. Cerca nel catalogo ufficiale datos.gob.es per argomento, tra cui casa, trasporti, lavoro e altri dati pubblici. Confronta editori, formati di file, link di distribuzione e licenze dichiarate, mantenendo visibili i link al catalogo e i metadati mancanti. Prosegui alle pagine successive quando utile. Il connettore restituisce solo i metadati del catalogo; non scarica né ispeziona i file, e una scheda da sola non dimostra aggiornamento, accesso o diritti di riutilizzo."
+          },
+          "ja-JP": {
+            "subtitle": "スペインのオープンデータ",
+            "description": "スペインでの研究やデータプロジェクト向けの公開データセットを検索できます。住宅、交通、雇用などのテーマ別に公式カタログ datos.gob.es を検索し、公開元、ファイル形式、配布リンク、記載ライセンスを比較できます。カタログリンクと不足しているメタデータも明示され、必要に応じて次ページへ進めます。このコネクタはカタログのメタデータのみを返し、データファイルのダウンロードや内容検査は行いません。掲載自体が最新性やアクセス可否、再利用権を保証するものではありません。"
+          },
+          "ka-GE": {
+            "subtitle": "ესპანეთის ღია მონაცემები",
+            "description": "იპოვეთ მონაცემთა ნაკრებები ესპანეთში კვლევებისა და მონაცემთა პროექტებისთვის. მოძებნეთ ოფიციალურ კატალოგში datos.gob.es თემების მიხედვით, მათ შორის საცხოვრებლის, ტრანსპორტის, დასაქმებისა და სხვა საჯარო მონაცემების შესახებ. შეადარეთ გამომცემლები, ფაილების ფორმატები, გავრცელების ბმულები და მითითებული ლიცენზიები კატალოგის ბმულებისა და ნაკლული მეტამონაცემების ჩვენებით. საჭიროებისას გადადით შემდეგ გვერდებზე. კონექტორი აბრუნებს მხოლოდ კატალოგის მეტამონაცემებს; არ ტვირთავს და არ ამოწმებს ფაილებს, ხოლო ჩანაწერი თავისთავად არ ადასტურებს აქტუალურობას, წვდომას ან ხელახალი გამოყენების უფლებას."
+          },
+          "kk": {
+            "subtitle": "Испанияның ашық деректері",
+            "description": "Испаниядағы зерттеулер мен деректер жобаларына арналған деректер жиындарын табыңыз. Тұрғын үй, көлік, жұмыспен қамту және басқа да қоғамдық деректер бойынша ресми datos.gob.es каталогынан тақырыппен іздеңіз. Баспагерлерді, файл пішімдерін, тарату сілтемелерін және көрсетілген лицензияларды салыстырып, каталог сілтемелері мен жетіспейтін метадеректерді көрінетін күйде сақтаңыз. Қажет кезде келесі беттерге өтіңіз. Коннектор тек каталог метадеректерін қайтарады; файлдарды жүктемейді немесе тексермейді, ал жазбаның болуы өзектілікті, қолжетімділікті не қайта пайдалану құқығын растамайды."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಮುಕ್ತ ದತ್ತಾಂಶ",
+            "description": "ಸ್ಪೇನ್‌ನಲ್ಲಿ ಸಂಶೋಧನೆ ಮತ್ತು ಡೇಟಾ ಯೋಜನೆಗಳಿಗಾಗಿ ಡೇಟಾಸೆಟ್‌ಗಳನ್ನು ಹುಡುಕಿ. ವಸತಿ, ಸಾರಿಗೆ, ಉದ್ಯೋಗ ಮತ್ತು ಇತರ ಸಾರ್ವಜನಿಕ ಡೇಟಾ ಅಗತ್ಯಗಳಿಗಾಗಿ ಅಧಿಕೃತ datos.gob.es ಕ್ಯಾಟಲಾಗ್ ಅನ್ನು ವಿಷಯದ ಪ್ರಕಾರ ಹುಡುಕಿ. ಕ್ಯಾಟಲಾಗ್ ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಕಾಣೆಯಾದ ಮೆಟಾಡೇಟಾವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಇರಿಸಿ ಪ್ರಕಾಶಕರು, ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್‌ಗಳು, ವಿತರಣಾ ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಘೋಷಿತ ಪರವಾನಗಿಗಳನ್ನು ಹೋಲಿಸಿ. ಅಗತ್ಯವಿದ್ದಾಗ ಮುಂದಿನ ಪುಟಗಳನ್ನು ನೋಡಿ. ಈ ಕನೆಕ್ಟರ್ ಕೇವಲ ಕ್ಯಾಟಲಾಗ್ ಮೆಟಾಡೇಟಾವನ್ನು ನೀಡುತ್ತದೆ; ಇದು ಡೇಟಾ ಫೈಲ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಅಥವಾ ಪರಿಶೀಲಿಸುವುದಿಲ್ಲ, ಮತ್ತು ಪಟ್ಟಿಯಲ್ಲಿರುವುದು ಮಾತ್ರ ನವೀನತೆ, ಪ್ರವೇಶ ಅಥವಾ ಮರುಬಳಕೆ ಹಕ್ಕುಗಳನ್ನು ದೃಢೀಕರಿಸುವುದಿಲ್ಲ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 공공 오픈데이터",
+            "description": "스페인에서의 연구 및 데이터 프로젝트를 위한 데이터셋을 찾아보세요. 주거, 교통, 고용 등 공공 데이터 주제별로 공식 datos.gob.es 카탈로그를 검색할 수 있습니다. 카탈로그 링크와 누락된 메타데이터를 그대로 표시한 상태에서 발행기관, 파일 형식, 배포 링크, 명시된 라이선스를 비교하고 필요 시 다음 페이지도 이어서 탐색하세요. 이 커넥터는 카탈로그 메타데이터만 반환하며 데이터 파일을 다운로드하거나 검사하지 않습니다. 목록 등재만으로 최신성, 접근성 또는 재사용 권리가 확정되지는 않습니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos atviri duomenys",
+            "description": "Raskite duomenų rinkinius tyrimams ir duomenų projektams Ispanijoje. Ieškokite oficialiame kataloge datos.gob.es pagal temas, įskaitant būstą, transportą, užimtumą ir kitus viešuosius duomenis. Palyginkite leidėjus, failų formatus, platinimo nuorodas ir deklaruotas licencijas, palikdami matomas katalogo nuorodas ir trūkstamus metaduomenis. Prireikus peržiūrėkite kitus puslapius. Jungtis pateikia tik katalogo metaduomenis; ji neatsisiunčia ir netikrina failų, o vien įrašas neįrodo aktualumo, prieigos ar pakartotinio naudojimo teisių."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas atvērtie dati",
+            "description": "Atrodiet datu kopas pētniecībai un datu projektiem Spānijā. Meklējiet oficiālajā katalogā datos.gob.es pēc tēmas, tostarp mājokļu, transporta, nodarbinātības un citiem publiskiem datiem. Salīdziniet izdevējus, failu formātus, izplatīšanas saites un norādītās licences, saglabājot redzamas kataloga saites un trūkstošos metadatus. Vajadzības gadījumā pārskatiet nākamās lapas. Savienotājs atgriež tikai kataloga metadatus; tas nelejupielādē un nepārbauda datu failus, un ieraksts pats par sevi neapliecina aktualitāti, piekļuvi vai atkārtotas izmantošanas tiesības."
+          },
+          "mk-MK": {
+            "subtitle": "Отворени податоци од Шпанија",
+            "description": "Најдете збирки на податоци за истражувања и податочни проекти во Шпанија. Пребарувајте во официјалниот каталог datos.gob.es по тема, вклучувајќи домување, транспорт, вработување и други јавни податоци. Споредете издавачи, формати на датотеки, врски за дистрибуција и наведени лиценци, со видливи врски до каталогот и недостасувачки метаподатоци. Продолжете на следните страници кога е потребно. Конекторот враќа само метаподатоци од каталогот; не презема и не проверува датотеки, а самото наведување не потврдува ажурност, пристап или права за повторна употреба."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ ഓപ്പൺ ഡാറ്റ",
+            "description": "സ്പെയിനിലെ ഗവേഷണത്തിനും ഡാറ്റ പ്രോജക്ടുകൾക്കുമായി ഡാറ്റാസെറ്റുകൾ കണ്ടെത്തുക. ഭവനം, ഗതാഗതം, തൊഴിൽ തുടങ്ങിയ പൊതു ഡാറ്റ വിഷയങ്ങൾക്കായി ഔദ്യോഗിക datos.gob.es കാറ്റലോഗിൽ തിരയുക. കാറ്റലോഗ് ലിങ്കുകളും ലഭ്യമല്ലാത്ത മെറ്റാഡാറ്റയും വ്യക്തമാക്കി പ്രസാധകർ, ഫയൽ ഫോർമാറ്റുകൾ, വിതരണ ലിങ്കുകൾ, പ്രഖ്യാപിത ലൈസൻസുകൾ എന്നിവ താരതമ്യം ചെയ്യുക. ആവശ്യമുള്ളപ്പോൾ അടുത്ത പേജുകളും പരിശോധിക്കുക. ഈ കണക്റ്റർ കാറ്റലോഗ് മെറ്റാഡാറ്റ മാത്രമാണ് നൽകുന്നത്; ഇത് ഡാറ്റ ഫയലുകൾ ഡൗൺലോഡ് ചെയ്യുകയോ പരിശോധിക്കുകയോ ചെയ്യുന്നില്ല, കൂടാതെ പട്ടികയിലുള്ളതുകൊണ്ട് മാത്രം പുതുമയോ പ്രവേശനമോ പുനരുപയോഗ അവകാശമോ ഉറപ്പാകുന്നില്ല."
+          },
+          "mn-MN": {
+            "subtitle": "Испанийн нээлттэй өгөгдөл",
+            "description": "Испани дахь судалгаа болон өгөгдлийн төслүүдэд зориулсан өгөгдлийн санг олоорой. Орон сууц, тээвэр, хөдөлмөр эрхлэлт болон бусад нийтийн өгөгдлийн хэрэгцээгээр албан ёсны datos.gob.es каталогоос сэдвээр хайна уу. Каталогийн холбоос болон дутуу мета өгөгдлийг ил харуулсан хэвээр нийтлэгчид, файлын формат, түгээлтийн холбоос болон зарлагдсан лицензүүдийг харьцуулна уу. Шаардлагатай бол дараагийн хуудсуудыг үргэлжлүүлэн шалгаарай. Холбогч нь зөвхөн каталогийн мета өгөгдлийг буцаана; файл татах эсвэл шалгахгүй бөгөөд жагсаалтад байгаа нь шинэлэг байдал, хандалт эсвэл дахин ашиглах эрхийг баталгаажуулахгүй."
+          },
+          "mr-IN": {
+            "subtitle": "स्पेनचा खुला डेटा",
+            "description": "स्पेनमधील संशोधन आणि डेटा प्रकल्पांसाठी डेटासेट शोधा. गृहनिर्माण, वाहतूक, रोजगार आणि इतर सार्वजनिक डेटा गरजांसाठी विषयानुसार अधिकृत datos.gob.es कॅटलॉग शोधा. कॅटलॉग दुवे आणि गहाळ मेटाडेटा स्पष्ट ठेवून प्रकाशक, फाइल स्वरूपे, वितरण दुवे आणि घोषित परवान्यांची तुलना करा. गरज असल्यास पुढील पृष्ठेही पहा. हा कनेक्टर फक्त कॅटलॉग मेटाडेटा देतो; तो डेटा फाइल्स डाउनलोड किंवा तपासत नाही, आणि केवळ सूचीबद्ध असण्याने अद्ययावतपणा, प्रवेश किंवा पुनर्वापर हक्क सिद्ध होत नाहीत."
+          },
+          "ms-MY": {
+            "subtitle": "Data terbuka Sepanyol",
+            "description": "Cari set data untuk penyelidikan dan projek data di Sepanyol. Carian katalog rasmi datos.gob.es mengikut topik, termasuk perumahan, pengangkutan, pekerjaan dan data awam lain. Bandingkan penerbit, format fail, pautan edaran dan lesen yang diisytiharkan dengan pautan katalog serta metadata yang tiada kekal jelas. Teruskan ke halaman seterusnya apabila berguna. Penyambung ini hanya memulangkan metadata katalog; ia tidak memuat turun atau memeriksa fail data, dan penyenaraian sahaja tidak membuktikan kemas kini, akses atau hak guna semula."
+          },
+          "my-MM": {
+            "subtitle": "စပိန် အများသုံးဒေတာ",
+            "description": "စပိန်နိုင်ငံရှိ သုတေသနနှင့် ဒေတာပရောဂျက်များအတွက် ဒေတာအစုများကို ရှာဖွေပါ။ အိမ်ရာ၊ သယ်ယူပို့ဆောင်ရေး၊ အလုပ်အကိုင်နှင့် အခြားအများပြည်သူဆိုင်ရာ ဒေတာလိုအပ်ချက်များအတွက် တရားဝင် datos.gob.es ကတ်တလောက်တွင် ခေါင်းစဉ်အလိုက် ရှာဖွေပါ။ ကတ်တလောက်လင့်ခ်များနှင့် မပြည့်စုံသော မက်တာဒေတာများကို မြင်သာအောင်ထား၍ ထုတ်ဝေသူများ၊ ဖိုင်ပုံစံများ၊ ဖြန့်ဝေမှုလင့်ခ်များနှင့် ကြေညာထားသော လိုင်စင်များကို နှိုင်းယှဉ်ပါ။ လိုအပ်ပါက နောက်စာမျက်နှာများသို့ ဆက်ကြည့်ပါ။ ဤချိတ်ဆက်ကိရိယာသည် ကတ်တလောက်မက်တာဒေတာကိုသာ ပြန်ပေးပြီး ဒေတာဖိုင်များကို ဒေါင်းလုဒ်လုပ်ခြင်း သို့မဟုတ် စစ်ဆေးခြင်း မပြုပါ၊ စာရင်းဝင်ရုံဖြင့် လတ်ဆတ်မှု၊ ဝင်ရောက်ခွင့် သို့မဟုတ် ပြန်လည်အသုံးပြုခွင့်ကို အတည်မပြုပါ။"
+          },
+          "nb-NO": {
+            "subtitle": "Åpne data for Spania",
+            "description": "Finn datasett til forskning og dataprosjekter i Spania. Søk i den offisielle katalogen datos.gob.es etter emne, inkludert bolig, transport, sysselsetting og andre offentlige databehov. Sammenlign utgivere, filformater, distribusjonslenker og oppgitte lisenser, med kataloglenker og manglende metadata synlige. Bla videre til neste sider ved behov. Koblingen returnerer kun katalogmetadata; den laster ikke ned eller undersøker datafiler, og en oppføring alene dokumenterer ikke aktualitet, tilgang eller gjenbruksrettigheter."
+          },
+          "nl-NL": {
+            "subtitle": "Open data voor Spanje",
+            "description": "Vind datasets voor onderzoek en dataprojecten in Spanje. Doorzoek de officiële catalogus datos.gob.es op onderwerp, zoals wonen, vervoer, werkgelegenheid en andere publieke data. Vergelijk uitgevers, bestandsformaten, distributielinks en vermelde licenties, met cataloguslinks en ontbrekende metadata zichtbaar. Ga zo nodig door naar volgende pagina's. De connector levert alleen catalogusmetadata; hij downloadt of controleert geen databestanden, en een vermelding alleen bewijst geen actualiteit, toegang of hergebruikrechten."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਦਾ ਓਪਨ ਡਾਟਾ",
+            "description": "ਸਪੇਨ ਵਿੱਚ ਖੋਜ ਅਤੇ ਡਾਟਾ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ ਡਾਟਾਸੈੱਟ ਲੱਭੋ। ਰਿਹਾਇਸ਼, ਆਵਾਜਾਈ, ਰੁਜ਼ਗਾਰ ਅਤੇ ਹੋਰ ਜਨਤਕ ਡਾਟਾ ਲੋੜਾਂ ਲਈ ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਅਧਿਕਾਰਤ datos.gob.es ਕੈਟਾਲਾਗ ਖੋਜੋ। ਕੈਟਾਲਾਗ ਲਿੰਕ ਅਤੇ ਗੁੰਮ ਮੈਟਾਡਾਟਾ ਸਾਫ਼ ਰੱਖਦੇ ਹੋਏ ਪ੍ਰਕਾਸ਼ਕਾਂ, ਫ਼ਾਈਲ ਫਾਰਮੈਟਾਂ, ਵੰਡ ਲਿੰਕਾਂ ਅਤੇ ਐਲਾਨੇ ਲਾਇਸੰਸਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਲੋੜ ਪੈਣ 'ਤੇ ਅਗਲੇ ਪੰਨੇ ਵੀ ਵੇਖੋ। ਇਹ ਕਨੈਕਟਰ ਸਿਰਫ਼ ਕੈਟਾਲਾਗ ਮੈਟਾਡਾਟਾ ਦਿੰਦਾ ਹੈ; ਇਹ ਡਾਟਾ ਫ਼ਾਈਲਾਂ ਡਾਊਨਲੋਡ ਜਾਂ ਜਾਂਚਦਾ ਨਹੀਂ ਹੈ, ਅਤੇ ਸਿਰਫ਼ ਸੂਚੀਬੱਧ ਹੋਣਾ ਤਾਜ਼ਗੀ, ਪਹੁੰਚ ਜਾਂ ਮੁੜ-ਵਰਤੋਂ ਦੇ ਅਧਿਕਾਰ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।"
+          },
+          "pl-PL": {
+            "subtitle": "Otwarte dane Hiszpanii",
+            "description": "Znajdź zbiory danych do badań i projektów w Hiszpanii. Przeszukuj oficjalny katalog datos.gob.es według tematów, takich jak mieszkalnictwo, transport, zatrudnienie i inne dane publiczne. Porównuj wydawców, formaty plików, linki dystrybucyjne oraz deklarowane licencje, zachowując widoczne linki do katalogu i brakujące metadane. W razie potrzeby przechodź na kolejne strony. Konektor zwraca wyłącznie metadane katalogu; nie pobiera ani nie sprawdza plików, a sam wpis nie potwierdza aktualności, dostępu ani praw do ponownego wykorzystania."
+          },
+          "pt-BR": {
+            "subtitle": "Dados abertos da Espanha",
+            "description": "Encontre conjuntos de dados para pesquisa e projetos na Espanha. Pesquise no catálogo oficial datos.gob.es por tema, incluindo habitação, transporte, emprego e outros dados públicos. Compare publicadores, formatos de arquivo, links de distribuição e licenças declaradas, mantendo visíveis os links do catálogo e metadados ausentes. Avance pelas páginas seguintes quando útil. O conector retorna metadados do catálogo; não baixa nem inspeciona arquivos de dados, e a listagem por si só não comprova atualidade, acesso ou direitos de reutilização."
+          },
+          "pt-PT": {
+            "subtitle": "Dados abertos de Espanha",
+            "description": "Encontre conjuntos de dados para investigação e projetos em Espanha. Pesquise no catálogo oficial datos.gob.es por tema, incluindo habitação, transportes, emprego e outros dados públicos. Compare editores, formatos de ficheiro, ligações de distribuição e licenças declaradas, mantendo visíveis as ligações do catálogo e os metadados em falta. Avance para páginas seguintes quando útil. O conector devolve metadados do catálogo; não descarrega nem inspeciona ficheiros, e uma listagem por si só não comprova atualidade, acesso ou direitos de reutilização."
+          },
+          "ro-RO": {
+            "subtitle": "Date deschise din Spania",
+            "description": "Găsiți seturi de date pentru cercetare și proiecte de date în Spania. Căutați în catalogul oficial datos.gob.es după subiect, inclusiv locuințe, transport, ocuparea forței de muncă și alte date publice. Comparați editorii, formatele de fișiere, linkurile de distribuție și licențele declarate, păstrând vizibile linkurile de catalog și metadatele lipsă. Continuați pe paginile următoare când este util. Conectorul returnează doar metadate din catalog; nu descarcă și nu inspectează fișiere, iar simpla listare nu confirmă actualitatea, accesul sau drepturile de reutilizare."
+          },
+          "ru-RU": {
+            "subtitle": "Открытые данные Испании",
+            "description": "Находите наборы данных для исследований и аналитических проектов в Испании. Ищите в официальном каталоге datos.gob.es по темам, включая жильё, транспорт, занятость и другие публичные данные. Сравнивайте издателей, форматы файлов, ссылки на распространение и заявленные лицензии, сохраняя видимость ссылок на каталог и отсутствующих метаданных. При необходимости переходите к следующим страницам. Коннектор возвращает только метаданные каталога: он не скачивает и не проверяет файлы, а само наличие записи не подтверждает актуальность, доступ или права на повторное использование."
+          },
+          "sk-SK": {
+            "subtitle": "Otvorené dáta Španielska",
+            "description": "Nájdite dátové sady na výskum a dátové projekty v Španielsku. Vyhľadávajte v oficiálnom katalógu datos.gob.es podľa témy vrátane bývania, dopravy, zamestnanosti a ďalších verejných dát. Porovnávajte vydavateľov, formáty súborov, distribučné odkazy a deklarované licencie so zobrazením odkazov na katalóg aj chýbajúcich metadát. Podľa potreby pokračujte na ďalšie stránky. Konektor vracia len metadáta katalógu; súbory nesťahuje ani nekontroluje a samotný záznam nepotvrdzuje aktuálnosť, prístup ani práva na opätovné použitie."
+          },
+          "sl-SI": {
+            "subtitle": "Odprti podatki Španije",
+            "description": "Poiščite nabore podatkov za raziskave in podatkovne projekte v Španiji. Iščite po uradnem katalogu datos.gob.es glede na temo, vključno s stanovanji, prometom, zaposlovanjem in drugimi javnimi podatki. Primerjajte izdajatelje, formate datotek, povezave za distribucijo in navedene licence, pri čemer ostanejo povezave kataloga in manjkajoči metapodatki vidni. Po potrebi nadaljujte na naslednje strani. Priključek vrača le metapodatke kataloga; datotek ne prenaša in ne pregleduje, sam vnos pa ne dokazuje ažurnosti, dostopa ali pravic ponovne uporabe."
+          },
+          "so-SO": {
+            "subtitle": "Xogta furan ee Isbaanishka",
+            "description": "Ka hel xog-ururinno loogu talagalay cilmi-baaris iyo mashruucyo xogeed gudaha Isbaanishka (España). Ka raadi buugga rasmiga ah ee datos.gob.es mawduuc ahaan, oo ay ku jiraan guryaha, gaadiidka, shaqada iyo baahiyaha kale ee xogta dadweynaha. Isbarbar dhig daabacayaasha, qaababka faylasha, xiriirrada qaybinta iyo shatiyada la shaaciyay, adigoo muujinaya xiriirrada buugga iyo xogta maqan. Sii wad boggaga xiga marka loo baahdo. Xiriiriyuhu wuxuu soo celiyaa oo keliya xogta qeexan ee buugga; ma soo dejiyo mana baaro faylasha xogta, liis-ku-jiridduna keligeed ma xaqiijiso cusboonaysiinta, gelitaanka ama xuquuqda dib-u-isticmaalka."
+          },
+          "sq-AL": {
+            "subtitle": "Të dhëna të hapura Spanjë",
+            "description": "Gjeni grupe të dhënash për kërkime dhe projekte të dhënash në Spanjë. Kërkoni në katalogun zyrtar datos.gob.es sipas temës, duke përfshirë strehimin, transportin, punësimin dhe të dhëna të tjera publike. Krahasoni botuesit, formatet e skedarëve, lidhjet e shpërndarjes dhe licencat e deklaruara, duke mbajtur të dukshme lidhjet e katalogut dhe metadatat që mungojnë. Vazhdoni në faqet e tjera kur është e dobishme. Lidhësi kthen vetëm metadatat e katalogut; nuk shkarkon dhe nuk kontrollon skedarët, dhe një listim më vete nuk vërteton freskinë, qasjen apo të drejtat e ripërdorimit."
+          },
+          "sr-RS": {
+            "subtitle": "Otvoreni podaci Španije",
+            "description": "Pronađite skupove podataka za istraživanja i podatkovne projekte u Španiji. Pretražujte zvanični katalog datos.gob.es po temi, uključujući stanovanje, prevoz, zapošljavanje i druge javne podatke. Uporedite izdavače, formate datoteka, linkove za distribuciju i navedene licence, uz vidljive linkove kataloga i nedostajuće metapodatke. Nastavite na sledeće stranice po potrebi. Konektor vraća samo metapodatke kataloga; ne preuzima i ne pregleda datoteke podataka, a sam unos ne potvrđuje ažurnost, pristup niti prava ponovne upotrebe."
+          },
+          "sv-SE": {
+            "subtitle": "Öppna data för Spanien",
+            "description": "Hitta dataset för forskning och dataprojekt i Spanien. Sök i den officiella katalogen datos.gob.es efter ämne, inklusive bostäder, transporter, sysselsättning och andra offentliga data. Jämför utgivare, filformat, distributionslänkar och angivna licenser med kataloglänkar och saknad metadata synliga. Gå vidare till fler sidor vid behov. Kopplingen returnerar endast katalogmetadata; den laddar inte ned eller granskar datafiler, och en post i sig styrker inte aktualitet, åtkomst eller återanvändningsrättigheter."
+          },
+          "sw-TZ": {
+            "subtitle": "Data huru za Uhispania",
+            "description": "Pata seti za data kwa utafiti na miradi ya data nchini Uhispania. Tafuta katika orodha rasmi ya datos.gob.es kwa mada, ikijumuisha makazi, usafiri, ajira na mahitaji mengine ya data za umma. Linganisha wachapishaji, miundo ya faili, viungo vya usambazaji na leseni zilizotangazwa huku viungo vya orodha na metadata zinazokosekana zikionekana wazi. Endelea kwenye kurasa zinazofuata inapofaa. Kiunganishi hiki hurejesha metadata ya orodha pekee; hakipakui wala kukagua faili za data, na kuwepo kwenye orodha pekee hakuthibitishi upya, upatikanaji au haki za matumizi tena."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் திறந்த தரவு",
+            "description": "ஸ்பெயினில் ஆராய்ச்சி மற்றும் தரவுத் திட்டங்களுக்கான தரவுத்தொகுப்புகளைக் கண்டறியுங்கள். வீட்டுவசதி, போக்குவரத்து, வேலைவாய்ப்பு மற்றும் பிற பொதுத் தரவுத் தேவைகளுக்கு தலைப்பு வாரியாக அதிகாரப்பூர்வ datos.gob.es பட்டியலில் தேடுங்கள். பட்டியல் இணைப்புகள் மற்றும் விடுபட்ட மெட்டாடேட்டாவைத் தெளிவாகக் காட்டி வெளியீட்டாளர்கள், கோப்பு வடிவங்கள், விநியோக இணைப்புகள் மற்றும் அறிவிக்கப்பட்ட உரிமங்களை ஒப்பிடுங்கள். தேவைப்படும்போது அடுத்த பக்கங்களையும் பார்க்கலாம். இந்த இணைப்பி பட்டியல் மெட்டாடேட்டாவை மட்டுமே தரும்; தரவுக் கோப்புகளைப் பதிவிறக்கவோ ஆய்வு செய்யவோ இல்லை, மேலும் பட்டியலிடப்பட்டிருப்பது மட்டுமே புதுப்பிப்பு, அணுகல் அல்லது மறுபயன்பாட்டு உரிமைகளை உறுதிப்படுத்தாது."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ ఓపెన్ డేటా",
+            "description": "స్పెయిన్‌లో పరిశోధన మరియు డేటా ప్రాజెక్టుల కోసం డేటాసెట్‌లను కనుగొనండి. గృహనిర్మాణం, రవాణా, ఉపాధి మరియు ఇతర ప్రజా డేటా అవసరాల కోసం అంశం వారీగా అధికారిక datos.gob.es కేటలాగ్‌లో శోధించండి. కేటలాగ్ లింక్‌లు మరియు లేని మెటాడేటాను స్పష్టంగా చూపుతూ ప్రచురణకర్తలు, ఫైల్ ఫార్మాట్లు, పంపిణీ లింక్‌లు మరియు ప్రకటించిన లైసెన్స్‌లను పోల్చండి. అవసరమైనప్పుడు తదుపరి పేజీలను చూడండి. ఈ కనెక్టర్ కేటలాగ్ మెటాడేటాను మాత్రమే అందిస్తుంది; ఇది డేటా ఫైళ్లను డౌన్‌లోడ్ చేయదు లేదా తనిఖీ చేయదు, మరియు కేవలం జాబితాలో ఉండటం వలన తాజాదనం, యాక్సెస్ లేదా పునర్వినియోగ హక్కులు నిర్ధారించబడవు."
+          },
+          "th-TH": {
+            "subtitle": "ข้อมูลเปิดของสเปน",
+            "description": "ค้นหาชุดข้อมูลสำหรับงานวิจัยและโครงการข้อมูลในสเปน ค้นหาในแค็ตตาล็อกทางการ datos.gob.es ตามหัวข้อ ทั้งที่อยู่อาศัย การขนส่ง การจ้างงาน และข้อมูลสาธารณะอื่นๆ เปรียบเทียบผู้เผยแพร่ รูปแบบไฟล์ ลิงก์เผยแพร่ และสัญญาอนุญาตที่ระบุไว้ โดยแสดงลิงก์แค็ตตาล็อกและเมทาดาทาที่ขาดหายไว้อย่างชัดเจน สามารถเปิดดูหน้าถัดไปได้เมื่อต้องการ ตัวเชื่อมต่อนี้ส่งคืนเฉพาะเมทาดาทาของแค็ตตาล็อก ไม่ได้ดาวน์โหลดหรือตรวจสอบไฟล์ข้อมูล และการมีรายการไม่ได้รับรองความใหม่ การเข้าถึง หรือสิทธิ์การนำกลับมาใช้ซ้ำ"
+          },
+          "tl": {
+            "subtitle": "Open data para sa Spain",
+            "description": "Humanap ng mga dataset para sa pananaliksik at proyektong data sa Spain. Maghanap sa opisyal na katalogo ng datos.gob.es ayon sa paksa, kabilang ang pabahay, transportasyon, trabaho, at iba pang pampublikong data. Ihambing ang mga publisher, format ng file, link ng distribusyon, at idineklarang lisensya habang nananatiling kita ang mga link ng katalogo at kulang na metadata. Magpatuloy sa mga susunod na pahina kung kailangan. Metadata ng katalogo lang ang ibinabalik ng connector; hindi ito nagda-download o nagsusuri ng mga file, at ang listahan ay hindi nagpapatunay ng pagiging bago, access, o karapatang gamitin muli."
+          },
+          "tr-TR": {
+            "subtitle": "İspanya açık verileri",
+            "description": "İspanya'daki araştırma ve veri projeleri için veri kümelerini bulun. Konut, ulaşım, istihdam ve diğer kamu verisi ihtiyaçları için resmi datos.gob.es kataloğunu konuya göre arayın. Katalog bağlantılarını ve eksik üst verileri görünür tutarak yayıncıları, dosya biçimlerini, dağıtım bağlantılarını ve beyan edilen lisansları karşılaştırın. Gerektiğinde sonraki sayfalara geçin. Bağlayıcı yalnızca katalog üst verilerini döndürür; veri dosyalarını indirmez veya incelemez ve yalnızca listelenmiş olması güncelliği, erişimi veya yeniden kullanım haklarını kanıtlamaz."
+          },
+          "uk-UA": {
+            "subtitle": "Відкриті дані Іспанії",
+            "description": "Знаходьте набори даних для досліджень і проєктів в Іспанії. Шукайте в офіційному каталозі datos.gob.es за темами, зокрема житло, транспорт, зайнятість та інші публічні дані. Порівнюйте видавців, формати файлів, посилання для завантаження й заявлені ліцензії, зберігаючи видимими посилання каталогу та відсутні метадані. За потреби переходьте на наступні сторінки. Конектор повертає лише метадані каталогу: він не завантажує і не перевіряє файли, а сам запис не підтверджує актуальність, доступ чи права повторного використання."
+          },
+          "ur": {
+            "subtitle": "اسپین کا اوپن ڈیٹا",
+            "description": "اسپین میں تحقیق اور ڈیٹا منصوبوں کے لیے ڈیٹاسیٹس تلاش کریں۔ رہائش، نقل و حمل، روزگار اور دیگر عوامی ڈیٹا ضروریات کے لیے موضوع کے لحاظ سے سرکاری datos.gob.es کیٹلاگ میں تلاش کریں۔ کیٹلاگ لنکس اور غائب میٹاڈیٹا کو واضح رکھتے ہوئے پبلشرز، فائل فارمیٹس، تقسیم کے لنکس اور اعلان کردہ لائسنسوں کا موازنہ کریں۔ ضرورت کے مطابق اگلے صفحات بھی دیکھیں۔ یہ کنیکٹر صرف کیٹلاگ میٹاڈیٹا فراہم کرتا ہے؛ یہ ڈیٹا فائلیں ڈاؤن لوڈ یا جانچتا نہیں، اور محض فہرست میں شامل ہونا تازگی، رسائی یا دوبارہ استعمال کے حقوق ثابت نہیں کرتا۔"
+          },
+          "vi-VN": {
+            "subtitle": "Dữ liệu mở Tây Ban Nha",
+            "description": "Tìm bộ dữ liệu cho nghiên cứu và dự án dữ liệu tại Tây Ban Nha. Tra cứu danh mục chính thức datos.gob.es theo chủ đề, bao gồm nhà ở, giao thông, việc làm và các dữ liệu công khác. So sánh đơn vị phát hành, định dạng tệp, liên kết phân phối và giấy phép công bố, đồng thời giữ rõ liên kết danh mục và siêu dữ liệu còn thiếu. Chuyển sang các trang tiếp theo khi cần. Trình kết nối chỉ trả về siêu dữ liệu danh mục; không tải xuống hay kiểm tra tệp dữ liệu, và việc có tên trong danh mục không chứng minh tính mới, quyền truy cập hay quyền tái sử dụng."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙开放数据目录",
+            "description": "查找适用于西班牙研究与数据项目的开放数据集。按住房、交通、就业等公共数据主题检索官方 datos.gob.es 目录，对比发布方、文件格式、分发链接与声明许可，同时保留目录链接和缺失的元数据提示，并按需继续翻页浏览。该连接器仅返回目录元数据，不会下载或检查数据文件；条目本身也不代表数据时效性、可访问性或再使用授权已获确认。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙開放數據目錄",
+            "description": "尋找適用於西班牙研究及數據項目的開放數據集。按房屋、交通、就業及其他公共數據主題搜尋官方 datos.gob.es 目錄，比較發佈機構、檔案格式、分發連結與聲明授權，同時清楚標示目錄連結及缺失的中繼資料，並於需要時繼續瀏覽下一頁。此連接器僅傳回目錄中繼資料，不會下載或檢查數據檔案；單憑目錄收錄亦不足以證明資料最新性、存取權限或再使用權利。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙開放資料目錄",
+            "description": "尋找適用於西班牙研究與資料專案的開放資料集。依住宅、交通、就業及其他公共資料需求搜尋官方 datos.gob.es 目錄，比較發布機關、檔案格式、發布連結與聲明授權，同時清楚保留目錄連結與缺漏的中繼資料，並於需要時繼續瀏覽後續頁面。此連接器僅回傳目錄中繼資料，不會下載或檢查資料檔案；單靠目錄收錄並不能證明資料即時性、存取權限或再利用權利。"
           }
         }
       }
@@ -110,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "spain-open-data",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "homepage": "https://aiplugins.megawebs.com/plugins/spain-open-data",
   "repository": "https://github.com/samihalawa/spain-open-data"
 }
