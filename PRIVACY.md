@@ -1,6 +1,6 @@
 # Privacidad — Spain Open Data 0.6.6
 
-Editor y operador del conector: Sami Halawa. Contacto: sami@samihalawa.com.
+Editor del conector: Agents AI Ltd. Contacto: sami@samihalawa.com.
 
 El anfitrión envía por HTTPS los argumentos necesarios a `https://aiplugins.megawebs.com/mcp/spain-open-data`. El servicio recibe términos de búsqueda, identificadores públicos, filtros y metadatos técnicos de conexión. Consulta proveedores oficiales para responder; esos proveedores reciben las consultas y la dirección de red del servicio según sus propias prácticas. No envíes contraseñas, conversaciones completas, documentos privados ni datos personales innecesarios como argumentos.
 

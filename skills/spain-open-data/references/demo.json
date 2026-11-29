@@ -136,6 +136,6 @@
       "Catalog metadata may be stale. Verify the original publisher, download availability, dataset-specific reuse licence, schema, units and update date before using data. No downstream distribution URL is fetched automatically.",
       "This comparison identifies metadata and missing checks, not working downloads, valid permission to reuse, observed data freshness or data quality."
     ],
-    "notice": "Independent software by Sami Halawa; not an official government service. Verify consequential decisions in the official source."
+    "notice": "Independent software by Agents AI Ltd.; not an official government service. Verify consequential decisions in the official source."
   }
 }

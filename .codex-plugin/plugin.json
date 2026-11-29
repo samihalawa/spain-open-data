@@ -1,7 +1,7 @@
 {
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Find open datasets from Spain (datos abiertos de España) in datos.gob.es. Compare publishers, formats, distribution links and declared licences for research and data projects.",
   "interface": {
@@ -13,7 +13,7 @@
       "Find Spanish transport datasets and link the official catalog entries.",
       "Necesito datos de empleo para un análisis: encuentra fuentes en datos.gob.es y señala qué información falta."
     ],
-    "developerName": "Sami Halawa",
+    "developerName": "Agents AI Ltd.",
     "displayName": "Spain Open Data",
     "logo": "./assets/logo.png",
     "longDescription": "Find datasets for research and data projects in Spain (España). Search the official datos.gob.es catalog by topic, including housing, transport, employment and other public-data needs. Compare publishers, file formats, distribution links and declared licences, with catalog links and missing metadata kept visible. Continue through further pages when useful. The connector returns catalog metadata; it does not download or inspect data files, and a listing alone does not establish freshness, access or reuse rights.",
@@ -39,7 +39,7 @@
   "license": "MIT",
   "name": "spain-open-data",
   "skills": "./skills",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/spain-open-data",
   "extensions": {
     "com.openai": {
